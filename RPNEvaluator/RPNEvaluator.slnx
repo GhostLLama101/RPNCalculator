@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RPNEvaluator/RPNEvaluator.csproj" />
+  <Project Path="RPNTest/RPNTest.csproj" />
+</Solution>
